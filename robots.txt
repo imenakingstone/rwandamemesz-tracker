@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rwandamemesz-tracker.vercel.app/sitemap.xml
